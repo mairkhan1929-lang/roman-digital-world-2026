@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1220"><meta name="description" content="ASHRAFUL ROMAN A TO Z Digital World">
+<link rel="manifest" href="manifest.webmanifest">
+<title>মুহাম্মদ আশরাফুল ইসলাম ওরফে রোমান | A TO Z DIGITAL WORLD</title>
+<style>
+:root{--bg:#080e19;--panel:#111c2d;--panel2:#17243a;--text:#eef4ff;--muted:#9aabc3;--line:#26364e;--accent:#43d6a1;--blue:#6ea8ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 90% 0%,#17345a 0,transparent 30%),var(--bg);color:var(--text);font:15px system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:22px 18px 16px;max-width:1100px;margin:auto}.brand{display:flex;align-items:center;gap:13px}.avatar{width:54px;height:54px;border-radius:17px;background:linear-gradient(135deg,#1c9d7a,#2765b8);display:grid;place-items:center;font-weight:900;font-size:20px}.eyebrow{color:var(--accent);font-size:11px;letter-spacing:2px;font-weight:800}.brand h1{font-size:20px;margin:3px 0}.sub{color:var(--muted);font-size:12px}.actions{display:flex;gap:8px;margin-top:18px}.btn,button{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:10px 13px;border-radius:12px;font-weight:650;cursor:pointer}.primary{background:var(--accent);color:#05251c;border:0}.wrap{max-width:1100px;margin:auto;padding:0 16px 50px}.hero{background:linear-gradient(120deg,#143a3a,#172b4d);border:1px solid #2b5b5b;padding:19px;border-radius:20px;margin:8px 0 16px}.hero h2{margin:0 0 7px;font-size:22px}.hero p{margin:0;color:#c4d8e7;line-height:1.5}.searchrow{display:flex;gap:8px;margin:14px 0}.searchrow input{flex:1;min-width:0}.input,select,textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;background:#0c1727;color:var(--text);font:inherit}.tabs{display:flex;gap:8px;overflow:auto;padding:3px 0 12px}.tab{white-space:nowrap}.tab.active{background:var(--accent);color:#05251c;border-color:var(--accent)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:11px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;min-height:112px;display:flex;flex-direction:column;gap:8px}.ico{font-size:25px}.card strong{font-size:14px}.card small{color:var(--muted);line-height:1.4}.card a{color:var(--blue);text-decoration:none;font-size:12px;font-weight:700;margin-top:auto}.sectionhead{display:flex;align-items:center;justify-content:space-between;margin:18px 0 12px}.sectionhead h3{margin:0;font-size:17px}.muted{color:var(--muted)}.profile{display:grid;grid-template-columns:1fr 1fr;gap:10px}.profile .full{grid-column:1/-1}.modal{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;padding:16px;z-index:5}.modal.show{display:flex}.dialog{width:min(520px,100%);max-height:90vh;overflow:auto;background:#101b2b;border:1px solid var(--line);border-radius:18px;padding:18px}.dialog h3{margin-top:0}.field{margin:11px 0}.field label{display:block;color:var(--muted);font-size:12px;margin-bottom:6px}.itemlist{display:grid;gap:9px}.linkitem{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);padding:12px;border-radius:13px}.linkitem a{color:var(--blue);text-decoration:none}.linkitem small{display:block;color:var(--muted)}.empty{padding:24px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:15px}.footer{text-align:center;color:var(--muted);font-size:11px;padding:30px 0}.hidden{display:none!important}@media(max-width:520px){.profile{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.brand h1{font-size:17px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="avatar">AR</div><div><div class="eyebrow">YOUR DIGITAL WORLD</div><h1>মুহাম্মদ আশরাফুল ইসলাম ওরফে রোমান</h1><div class="sub">A TO Z DIGITAL WORLD</div></div></div>
+ <div class="actions"><button id="langBtn">বাংলা</button><button id="installBtn" class="primary">Install App</button></div>
+</header>
+<main class="wrap">
+ <section class="hero"><h2 id="welcome">Everything in one place.</h2><p id="tagline">Your personal hub for education, services, social media, business and everyday tools.</p></section>
+ <div class="searchrow"><input class="input" id="search" placeholder="Search apps, websites, categories..."><button class="primary" id="addBtn">＋ Add</button></div>
+ <div class="tabs" id="tabs"></div>
+ <div class="sectionhead"><h3 id="sectionTitle">Explore categories</h3><span class="muted" id="count"></span></div>
+ <div class="grid" id="cards"></div>
+ <section id="profileSection">
+  <div class="sectionhead"><h3 id="profileTitle">My Personal Hub</h3><button id="editProfile">Edit profile</button></div>
+  <div class="card">
+   <div class="profile">
+    <div class="full"><strong id="pName">Ashraful Roman</strong><div class="muted" id="pBio">Personal profile & saved links</div></div>
+    <div><small class="muted">Mobile</small><div id="pPhone">Not added</div></div>
+    <div><small class="muted">Email</small><div id="pEmail">Not added</div></div>
+    <div class="full"><small class="muted">Address</small><div id="pAddress">Not added</div></div>
+   </div>
+  </div>
+  <div class="sectionhead"><h3 id="savedTitle">My saved IDs & links</h3><button id="addLinkBtn">＋ Add link</button></div>
+  <div class="itemlist" id="savedLinks"></div>
+ </section>
+ <div class="footer">ASHRAFUL ROMAN • A TO Z DIGITAL WORLD<br>External services open on their official websites. Always verify a website before entering personal information.</div>
+</main>
+<div class="modal" id="modal"><div class="dialog"><h3 id="modalTitle">Add a link</h3><form id="linkForm">
+ <div class="field"><label>Name / নাম</label><input class="input" id="linkName" required></div>
+ <div class="field"><label>Category / বিভাগ</label><select id="linkCategory" class="input"></select></div>
+ <div class="field"><label>Website URL / লিংক</label><input class="input" id="linkUrl" type="url" placeholder="https://example.com" required></div>
+ <div class="field"><label>Note / বিবরণ</label><input class="input" id="linkNote"></div>
+ <div class="actions"><button class="primary" type="submit">Save</button><button type="button" id="closeModal">Cancel</button></div>
+ </form></div></div>
+<div class="modal" id="profileModal"><div class="dialog"><h3>Edit personal profile</h3><form id="profileForm">
+ <div class="field"><label>Full name</label><input class="input" id="nameInput" value="Ashraful Roman"></div>
+ <div class="field"><label>Mobile number</label><input class="input" id="phoneInput" type="tel"></div>
+ <div class="field"><label>Email</label><input class="input" id="emailInput" type="email"></div>
+ <div class="field"><label>Address</label><input class="input" id="addressInput"></div>
+ <div class="field"><label>Short bio</label><textarea class="input" id="bioInput" rows="2"></textarea></div>
+ <div class="actions"><button class="primary" type="submit">Save profile</button><button type="button" id="closeProfile">Cancel</button></div>
+ </form></div></div>
+<script>
+const categories=[
+ {id:"all",en:"All",bn:"সব",icon:"🌐"},
+ {id:"profile",en:"My IDs",bn:"আমার আইডি",icon:"👤"},
+ {id:"browser",en:"Browsers",bn:"ব্রাউজার",icon:"🧭"},
+ {id:"education",en:"Education",bn:"শিক্ষা অঙ্গন",icon:"🎓"},
+ {id:"gov",en:"Govt Services",bn:"সরকারি সেবা",icon:"🏛️"},
+ {id:"social",en:"Social Media",bn:"সোশ্যাল মিডিয়া",icon:"💬"},
+ {id:"business",en:"Business",bn:"ব্যবসা",icon:"🏪"},
+ {id:"ai",en:"AI Tools",bn:"এআই টুলস",icon:"✨"},
+ {id:"finance",en:"Finance",bn:"আর্থিক সেবা",icon:"💳"},
+ {id:"news",en:"News",bn:"সংবাদ",icon:"📰"},
+ {id:"shopping",en:"Shopping",bn:"কেনাকাটা",icon:"🛍️"},
+ {id:"travel",en:"Travel & Maps",bn:"ভ্রমণ ও মানচিত্র",icon:"🗺️"},
+ {id:"media",en:"Photo & Video",bn:"ছবি ও ভিডিও",icon:"🎬"},
+ {id:"tools",en:"Daily Tools",bn:"দৈনন্দিন টুলস",icon:"🧰"}
+];
+const seed=[
+["Google Chrome","browser","https://www.google.com/chrome/","Browser"],
+["Mozilla Firefox","browser","https://www.mozilla.org/firefox/","Browser"],
+["Microsoft Edge","browser","https://www.microsoft.com/edge","Browser"],
+["Opera","browser","https://www.opera.com/","Browser"],
+["Brave","browser","https://brave.com/","Browser"],
+["DuckDuckGo","browser","https://duckduckgo.com/","Privacy browser/search"],
+["Samsung Internet","browser","https://www.samsung.com/us/apps/samsung-internet/","Android browser"],
+["Google Search","browser","https://www.google.com/","Search engine"],
+["আমার শিক্ষা অঙ্গন","education","https://www.educationboard.gov.bd/","বাংলাদেশ শিক্ষা বোর্ডের তথ্য"],
+["Education Board Results","education","https://educationboardresults.gov.bd/","SSC ও HSC ফলাফল"],
+["National University","education","https://www.nu.ac.bd/","জাতীয় বিশ্ববিদ্যালয়"],
+["NCTB","education","https://nctb.gov.bd/","পাঠ্যবই ও শিক্ষাক্রম"],
+["মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর","education","https://dshe.gov.bd/","শিক্ষা সংক্রান্ত তথ্য"],
+["মাদ্রাসা শিক্ষা বোর্ড","education","https://bmeb.gov.bd/","মাদ্রাসা শিক্ষা"],
+["বাংলাদেশ কারিগরি শিক্ষা বোর্ড","education","https://bteb.gov.bd/","কারিগরি শিক্ষা"],
+["জাতীয় বিশ্ববিদ্যালয় ভর্তি","education","https://www.nu.ac.bd/","ভর্তি বিজ্ঞপ্তি"],
+["জাতীয় পরিচয়পত্র (NID)","gov","https://services.nidw.gov.bd/","NID সেবা"],
+["জন্ম ও মৃত্যু নিবন্ধন","gov","https://bdris.gov.bd/","জন্ম-মৃত্যু নিবন্ধন"],
+["বাংলাদেশ ই-পাসপোর্ট","gov","https://www.epassport.gov.bd/","পাসপোর্ট আবেদন"],
+["ভূমি সেবা","gov","https://land.gov.bd/","ভূমি সংক্রান্ত সেবা"],
+["জাতীয় তথ্য বাতায়ন","gov","https://bangladesh.gov.bd/","সরকারি তথ্য"],
+["বাংলাদেশ সরকারি কর্ম কমিশন","gov","https://bpsc.gov.bd/","সরকারি নিয়োগ"],
+["BRTA","gov","https://brta.gov.bd/","যানবাহন ও ড্রাইভিং সেবা"],
+["bKash","finance","https://www.bkash.com/","Official website"],
+["Nagad","finance","https://nagad.com.bd/","Official website"],
+["Rocket","finance","https://www.dutchbanglabank.com/rocket/","Dutch-Bangla Bank"],
+["Facebook","social","https://www.facebook.com/","Social network"],
+["TikTok","social","https://www.tiktok.com/","Short videos"],
+["Instagram","social","https://www.instagram.com/","Photos & reels"],
+["YouTube","social","https://www.youtube.com/","Video platform"],
+["WhatsApp","social","https://www.whatsapp.com/","Messaging"],
+["Telegram","social","https://telegram.org/","Messaging"],
+["Messenger","social","https://www.messenger.com/","Messaging"],
+["IMO","social","https://imo.im/","Messaging"],
+["LinkedIn","social","https://www.linkedin.com/","Professional network"],
+["X","social","https://x.com/","Social network"],
+["ChatGPT","ai","https://chatgpt.com/","AI assistant"],
+["Google Gemini","ai","https://gemini.google.com/","AI assistant"],
+["Microsoft Copilot","ai","https://copilot.microsoft.com/","AI assistant"],
+["Canva","media","https://www.canva.com/","Design & editing"],
+["CapCut","media","https://www.capcut.com/","Video editing"],
+["Google Maps","travel","https://maps.google.com/","Maps & navigation"],
+["Google Translate","tools","https://translate.google.com/","Translation"],
+["Gmail","tools","https://mail.google.com/","Email"],
+["Google Drive","tools","https://drive.google.com/","Cloud storage"],
+["Prothom Alo","news","https://www.prothomalo.com/","News"],
+["BBC Bangla","news","https://www.bbc.com/bengali","News"],
+["Daraz Bangladesh","shopping","https://www.daraz.com.bd/","Online shopping"],
+["Pure Sweet Meat Bakery & Confectionery","business","","নিজের ব্যবসার লিংক পরে যোগ করুন"]
+].map((x,i)=>({id:"seed"+i,name:x[0],cat:x[1],url:x[2],note:x[3],seed:true}));
+let lang=localStorage.getItem("ar_lang")||"en", active="all", custom=JSON.parse(localStorage.getItem("ar_custom")||"[]"), profile=JSON.parse(localStorage.getItem("ar_profile")||"{}");
+const $=id=>document.getElementById(id), label=c=>lang==="bn"?c.bn:c.en;
+function save(){localStorage.setItem("ar_custom",JSON.stringify(custom))}
+function allItems(){return [...seed,...custom]}
+function renderTabs(){ $("tabs").innerHTML=categories.map(c=>`<button class="tab ${active===c.id?"active":""}" data-id="${c.id}">${c.icon} ${label(c)}</button>`).join("");document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{active=b.dataset.id;render()})}
+function renderCards(){let q=$("search").value.toLowerCase();let items=allItems().filter(x=>(active==="all"||x.cat===active)&&(`${x.name} ${x.note} ${x.cat}`).toLowerCase().includes(q));$("count").textContent=items.length+" items";$("cards").innerHTML=items.map(x=>{let c=categories.find(y=>y.id===x.cat)||categories[0];return `<article class="card"><div class="ico">${c.icon}</div><strong>${esc(x.name)}</strong><small>${esc(x.note||"")}</small>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">Open website ↗</a>`:`<small class="muted">Add your business URL</small>`}</article>`}).join("")||'<div class="empty">No results found.</div>'}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function renderSaved(){let list=custom.filter(x=>x.cat==="profile"||x.cat==="social"||x.cat==="business");$("savedLinks").innerHTML=list.length?list.map(x=>`<div class="linkitem"><div><strong>${esc(x.name)}</strong><small>${esc(x.note||x.url)}</small></div><div style="display:flex;gap:7px">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">Open</a>`:""}<button data-del="${x.id}">Delete</button></div></div>`).join(""):'<div class="empty">No personal links added yet. Tap “Add link”.</div>';document.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{custom=custom.filter(x=>x.id!==b.dataset.del);save();render()})}
+function renderProfile(){ $("pName").textContent=profile.name||"মুহাম্মদ আশরাফুল ইসলাম ওরফে রোমান";$("pPhone").textContent=profile.phone||"Not added";$("pEmail").textContent=profile.email||"Not added";$("pAddress").textContent=profile.address||"Not added";$("pBio").textContent=profile.bio||"Personal profile & saved links"}
+function render(){renderTabs();renderCards();renderSaved();renderProfile();$("langBtn").textContent=lang==="en"?"বাংলা":"English";$("welcome").textContent=lang==="en"?"Everything in one place.":"সবকিছু এক জায়গায়।";$("tagline").textContent=lang==="en"?"Your personal hub for education, services, social media, business and everyday tools.":"শিক্ষা, সেবা, সোশ্যাল মিডিয়া, ব্যবসা ও দৈনন্দিন প্রয়োজনের ডিজিটাল ঠিকানা।";$("sectionTitle").textContent=lang==="en"?"Explore categories":"বিভাগসমূহ";$("profileTitle").textContent=lang==="en"?"My Personal Hub":"আমার ব্যক্তিগত হাব";$("savedTitle").textContent=lang==="en"?"My saved IDs & links":"আমার আইডি ও লিংক"}
+$("search").addEventListener("input",renderCards);
+$("langBtn").onclick=()=>{lang=lang==="en"?"bn":"en";localStorage.setItem("ar_lang",lang);render()};
+function openModal(id){$(id).classList.add("show")}function closeModal(id){$(id).classList.remove("show")}
+function fillCategories(){ $("linkCategory").innerHTML=categories.filter(c=>c.id!=="all").map(c=>`<option value="${c.id}">${c.en} / ${c.bn}</option>`).join("")}
+$("addBtn").onclick=()=>openModal("modal");$("addLinkBtn").onclick=()=>{ $("linkCategory").value="profile";openModal("modal")};$("closeModal").onclick=()=>closeModal("modal");
+$("linkForm").onsubmit=e=>{e.preventDefault();let url=$("linkUrl").value.trim();if(!/^https?:\/\//i.test(url)){alert("Please enter a full URL starting with https://");return}custom.unshift({id:"c"+Date.now(),name:$("linkName").value.trim(),cat:$("linkCategory").value,url,note:$("linkNote").value.trim()});save();e.target.reset();closeModal("modal");render()};
+$("editProfile").onclick=()=>{ $("nameInput").value=profile.name||"মুহাম্মদ আশরাফুল ইসলাম ওরফে রোমান";$("phoneInput").value=profile.phone||"";$("emailInput").value=profile.email||"";$("addressInput").value=profile.address||"";$("bioInput").value=profile.bio||"";openModal("profileModal")};
+$("closeProfile").onclick=()=>closeModal("profileModal");
+$("profileForm").onsubmit=e=>{e.preventDefault();profile={name:$("nameInput").value,phone:$("phoneInput").value,email:$("emailInput").value,address:$("addressInput").value,bio:$("bioInput").value};localStorage.setItem("ar_profile",JSON.stringify(profile));closeModal("profileModal");renderProfile()};
+let deferredPrompt;$("installBtn").onclick=async()=>{if(deferredPrompt){deferredPrompt.prompt();deferredPrompt=null}else alert("To install: open this website in Chrome, tap the three-dot menu, then choose “Install app” or “Add to Home screen”.")};
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredPrompt=e});
+if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+fillCategories();render();
+</script>
+</body></html>

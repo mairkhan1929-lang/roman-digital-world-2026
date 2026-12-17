@@ -1,0 +1,9 @@
+{
+  "name": "ASHRAFUL ROMAN A TO Z DIGITAL WORLD",
+  "short_name": "Roman A to Z",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080e19",
+  "theme_color": "#0b1220",
+  "description": "Personal digital hub and all-in-one directory"
+}
